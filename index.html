@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Chrono Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stopwatch-wrapper">
+        <div class="glass-container">
+            <div class="app-title">Precision Chrono v2.0</div>
+            
+            <div class="display-container">
+                <div class="display" id="display">
+                    00:00:00<span class="time-ms">.00</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-start" id="startBtn">Start</button>
+                <button class="btn btn-pause" id="pauseBtn" disabled>Pause</button>
+                <button class="btn btn-lap" id="lapBtn" disabled>Lap</button>
+                <button class="btn btn-reset" id="resetBtn">Reset</button>
+            </div>
+
+            <div class="lap-panel">
+                <div class="lap-header">
+                    <span>Data Logs</span>
+                    <button id="clearLaps" class="clear-link">Wipe Records</button>
+                </div>
+                <div class="lap-list-container" id="lapList">
+                    <div class="empty-msg">System Standby...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
